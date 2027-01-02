@@ -1,0 +1,20 @@
+schema_version = "1.0.0"
+
+id = "green_yuri"
+version = "1.0.1"
+name = "The Guy She Was Interested in Wasn't a Guy at All"
+tagline = "Theme based on the \"Green Yuri\" manga/anime series"
+maintainer = "byebyeLAN"
+type = "theme"
+
+blender_version_min = "5.0.0"
+
+# # Optional: tag list defined by Blender and server, see:
+# # https://docs.blender.org/manual/en/dev/advanced/extensions/tags.html
+tags = ["Dark", "Colorful", "Inspired By"]
+
+# License conforming to https://spdx.org/licenses/ (use "SPDX: prefix)
+# https://docs.blender.org/manual/en/dev/extensions/licenses.html
+license = [
+  "SPDX:GPL-2.0-or-later",
+]
